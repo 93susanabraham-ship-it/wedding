@@ -5,15 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Daryl &amp; Susan · Wedding Invitation</title>
 <meta property="og:title" content="Daryl &amp; Susan · Wedding Invitation">
-<meta property="og:description" content="31 December 2026 · Little Flower Church, Kaprassery. Tap to open the invitation and RSVP.">
-<meta property="og:image" content="https://YOUR-USERNAME.github.io/wedding/share.jpg">
+<meta property="og:description" content="31 December 2026 · Little Flower Church, Kavaraparambu. Tap to open the invitation and RSVP.">
+<meta property="og:image" content="https://93susanabraham-ship-it.github.io/wedding/share.jpg">
 <meta property="og:image:width" content="600">
 <meta property="og:image:height" content="600">
-<meta property="og:url" content="https://YOUR-USERNAME.github.io/wedding/daryl/">
+<meta property="og:url" content="https://93susanabraham-ship-it.github.io/wedding/daryl/">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Cormorant+SC:wght@500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Cormorant+SC:wght@500;600&display=swap">
 <script>
 /* ======================================================================
    EDIT EVERYTHING IN THIS BLOCK. Nothing else needs to change.
@@ -30,7 +30,7 @@ const WEDDING = {
              regards: "",
              contactPhone: "94001 34630 / 94001 34631",
              SCRIPT_URL: "" },     // web-app URL of the script in Susan's Sheet
-    daryl: { partnerOne: "Daryl", partnerTwo: "Susan", monogram: "D&S",
+    daryl: { parentTitles: true, partnerOne: "Daryl", partnerTwo: "Susan", monogram: "D&S",
              host: "daryl", guestOf: "susan", child: "son", partnerRel: "D/o",
              regards: "With love and regards,\nSteve, Kavya, Staryl, Philip, Dylan, Derin, Daniel",
              contactPhone: "98950 15918",
@@ -44,7 +44,7 @@ const WEDDING = {
   verse: "Make my joy complete by being like-minded, having the same love, being one in spirit and of one mind.\nPhilippians 2:2",
   inviteLine: "cordially invite your prayerful presence on the occasion of the marriage of our",
   when: { month: "December", weekday: "Thursday", day: "31", year: "2026", time: "3:30 PM" },
-  solemn: "which will, by the grace of God, be solemnized at Little Flower Church, Kaprassery, and thereafter for the reception at One Kochi, Nedumbassery",
+  solemn: "which will, by the grace of God, be solemnized at Little Flower Church, Kavaraparambu, and thereafter for the reception at One Kochi, Nedumbassery",
   dateISO:    "2026-12-31T15:30:00+05:30", // ceremony start, used for the countdown
   dateText:   "Thursday, the thirty-first of December, 2026",
   dateShort:  "31 · 12 · 2026",
@@ -59,7 +59,7 @@ const WEDDING = {
   // names and date are written onto the banner. Used when "video" is empty.
   frames: ["../frames/1-arch.jpg", "../frames/2-backdrop.jpg", "../frames/3-stage.jpg", "../frames/4-gazebo.jpg",
            "../frames/5-flowers.jpg", "../frames/6-couple.jpg", "../frames/7-banner.jpg"],
-  frameStep: 1.6,      // seconds between images
+  frameStep: 1.25,     // seconds between images (the first one starts right after the tap)
   // Frames that "bloom" outward from these points (where the new flowers are) instead of fading in.
   // Numbers are image positions in the list above; points are "x% y%" across the image.
   bloom: {
@@ -76,11 +76,12 @@ const WEDDING = {
   // "directions" is the Google Maps link guests open; "start"/"end" are in UTC (IST minus 5:30).
   events: [
     { name: "The Ceremony",  time: "3:30 pm",
-      venue: "Little Flower Church", address: "Kaprassery, Nedumbassery, Ernakulam, Kerala 683585",
-      directions: "https://share.google/g7BgZhfaBKJJyA4C1",
+      venue: "Little Flower Church", address: "Kavaraparambu, Nayathode, Nedumbassery, Ernakulam, Kerala 683572",
+      directions: "https://share.google/6QCkDlKAEB51Qxrfs",
       start: "20261231T100000Z", end: "20261231T113000Z" },
     { name: "The Reception", time: "6:00 pm onwards",
       venue: "One Kochi", address: "Airport Road, opposite CIAL Golf Course, Nedumbassery, Kochi, Kerala",
+      note: "Uber, Ola and cabs are easy to get here · Parking on site",
       directions: "https://share.google/ICF954Q3ye4OIRTy0",
       start: "20261231T123000Z", end: "20261231T190000Z" }
   ],
@@ -98,14 +99,14 @@ const WEDDING = {
 
   // Questions & answers. Each opens when tapped.
   faqs: [
-    { q: "How far apart are the venues?",   a: "Little Flower Church and One Kochi are both in Nedumbassery, a short drive apart near Cochin International Airport." },
-    { q: "Is there parking at the venues?", a: "Yes, both venues have parking on site." }   // SAMPLE — please confirm
+    { q: "How far apart are the venues?",   a: "Cochin International Airport to Little Flower Church, Kavaraparambu: 3.2 km, about 7 minutes by car. Little Flower Church to One Kochi: 6.1 km, about 11 minutes by car." },
+    { q: "Is there parking at the venues?", a: "Yes, both venues have parking on site. Both are just minutes from Cochin International Airport, so Uber, Ola and local cabs are easy to get to and from either venue." }   // parking: please confirm
   ],
 
   // Background music: put your copy of the song in this folder and write its name,
   // e.g. "what-dreams-are-made-of.mp3". It starts when the guest taps to open.
   // If your video already has the song in it, leave this empty.
-  musicFile: "",
+  musicFile: "../spring-1.mp3",
   maxPerHome:   15                         // upper limit on the guest steppers
   // The RSVP web-app URLs live in "sides" above. While one is empty, that link's
   // form runs in demo mode and sends nothing.
@@ -132,7 +133,7 @@ const WEDDING = {
   --line:#e0cfba;
   --ok:#2f6b4f;
   --err:#9b2c2c;
-  --script:"Pinyon Script", "Snell Roundhand", cursive;
+  --script:"Great Vibes", "Snell Roundhand", cursive;
   --serif:"Cormorant Garamond", Garamond, "Times New Roman", serif;
   --caps:"Cormorant SC", "Cormorant Garamond", Garamond, serif;
   color-scheme: light;
@@ -159,7 +160,7 @@ a{color:var(--ink)}
 #intro.gone{opacity:0;visibility:hidden}
 .env-wrap{display:grid;justify-items:center;gap:1.4rem;text-align:center}
 .dear{font-family:var(--caps);letter-spacing:.14em;color:var(--ink);font-size:1rem;margin:0}
-.dear strong{display:block;font-family:var(--script);font-weight:400;letter-spacing:0;font-size:2.2rem;line-height:1.2;text-transform:none}
+.dear strong{display:block;font-family:var(--script);font-weight:400;letter-spacing:0;font-size:2.1rem;line-height:1.2;text-transform:none}
 .envelope{
   position:relative;width:min(340px,82vw);aspect-ratio:3/2;max-width:100%;
   background:var(--wash);border:1.5px solid var(--ink);cursor:pointer;
@@ -225,12 +226,12 @@ section + section{margin-top:clamp(40px,8vw,64px)}
 .invite p{margin-left:auto;margin-right:auto}
 .verse{white-space:pre-line;font-style:italic;font-size:1rem;color:var(--ink-soft);max-width:36ch;margin:0 auto 1.6rem;line-height:1.5}
 .host-parents{font-family:var(--serif);font-weight:600;font-size:clamp(1.2rem,4.8vw,1.5rem);color:var(--ink-deep);margin:0;text-wrap:balance;line-height:1.3}
-.host-home{font-family:var(--script);font-size:clamp(1.35rem,5.4vw,1.75rem);color:var(--ink);margin:.2rem 0 1rem;line-height:1.3}
+.host-home{font-family:var(--script);text-wrap:balance;font-size:clamp(.95rem,3.8vw,1.1rem);color:var(--ink);margin:.2rem 0 1rem;line-height:1.3}
 .invite-line{font-size:1.12rem;max-width:30ch;margin:0 auto .6rem;text-wrap:balance}
 .invite .names{font-size:clamp(2.8rem,12vw,4.6rem)}
 .invite .names .amp{font-family:var(--serif);font-size:.3em;letter-spacing:.06em;line-height:1.6}
 .partner-of{font-weight:600;font-size:1.05rem;margin:.4rem 0 0;text-wrap:balance}
-.partner-home{font-family:var(--script);font-size:1.32rem;color:var(--ink);margin:.2rem 0 0;line-height:1.3}   /* same style as the hosts' home */
+.partner-home{font-family:var(--script);text-wrap:balance;font-size:1.3rem;color:var(--ink);margin:.2rem 0 0;line-height:1.3}   /* same style as the hosts' home */
 .on{margin:.7rem 0 .2rem;font-style:italic}
 .when{display:grid;justify-items:center;gap:.1rem;font-family:var(--caps);color:var(--ink-deep);margin-bottom:1rem}
 .w-month,.w-year{letter-spacing:.2em;font-size:1.15rem}
@@ -243,12 +244,12 @@ section + section{margin-top:clamp(40px,8vw,64px)}
 .city{margin:0;color:var(--ink-soft)}
 .rule{display:block;margin:1.8rem auto;width:180px;height:18px;color:var(--ink)}
 section[hidden] + .rule{display:none}   /* no doubled divider where a section is switched off */
-h2{font-family:var(--script);font-weight:400;font-size:clamp(2.3rem,8vw,3rem);color:var(--ink);margin:0 0 1rem;line-height:1.1}
+h2{font-family:var(--script);font-weight:400;font-size:clamp(1.7rem,6vw,2.2rem);color:var(--ink);margin:0 0 1rem;line-height:1.1}
 
-.countdown{display:flex;justify-content:center;gap:clamp(10px,3vw,22px);margin-top:1.4rem;flex-wrap:wrap}
-.cd{min-width:70px;padding:.6rem .4rem;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.countdown{display:flex;justify-content:center;gap:clamp(6px,2vw,16px);margin-top:1.4rem;flex-wrap:nowrap}   /* days · hours · minutes · seconds on one line */
+.cd{flex:1 1 0;min-width:0;max-width:86px;padding:.6rem .2rem;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .cd b{display:block;font-family:var(--serif);font-weight:500;font-size:2rem;line-height:1;font-variant-numeric:tabular-nums;color:var(--ink)}
-.cd span{font-family:var(--caps);letter-spacing:.16em;font-size:.75rem;color:var(--ink-soft)}
+.cd span{font-family:var(--caps);letter-spacing:.1em;font-size:.7rem;color:var(--ink-soft)}
 
 .events{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;text-align:center}
 .event{padding:1.4rem 1rem;border:1px solid var(--line);background:linear-gradient(var(--paper),var(--wash))}
@@ -256,6 +257,7 @@ h2{font-family:var(--script);font-weight:400;font-size:clamp(2.3rem,8vw,3rem);co
 .event .time{font-size:1.4rem;font-style:italic;margin:0}
 .event .venue{font-weight:600;margin:.6rem 0 0}
 .event .addr{margin:0;color:var(--ink-soft)}
+.event .note{margin:.35rem 0 0;font-style:italic;font-size:.95rem;color:var(--ink)}
 .links{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap;margin-top:1rem}
 .chip{font-family:var(--caps);letter-spacing:.1em;font-size:.85rem;text-decoration:none;
   border:1px solid var(--ink);padding:.35rem .8rem;border-radius:999px;color:var(--ink);background:var(--paper)}
@@ -276,7 +278,7 @@ input:focus,textarea:focus{outline:none;border-color:var(--ink)}
 .choice input{position:absolute;opacity:0;pointer-events:none}
 .choice label{margin:0;cursor:pointer;text-align:center;border:1.5px solid var(--line);padding:.9rem .5rem;
   font-family:var(--serif);letter-spacing:0;font-size:1.05rem;color:var(--ink-deep);transition:all .2s}
-.choice label small{display:block;font-family:var(--script);font-size:1.6rem;color:var(--ink);line-height:1.2}
+.choice label small{display:block;font-family:var(--script);font-size:1.5rem;color:var(--ink);line-height:1.2}
 .choice input:checked + label{border-color:var(--ink);background:var(--wash);box-shadow:inset 0 0 0 1px var(--ink)}
 .choice input:focus-visible + label{outline:2px solid var(--ink);outline-offset:2px}
 .counts{display:grid;grid-template-columns:1fr 1fr;gap:16px}
@@ -301,7 +303,7 @@ input:focus,textarea:focus{outline:none;border-color:var(--ink)}
 .linkbtn{background:none;border:0;font:inherit;color:var(--ink);text-decoration:underline;cursor:pointer;padding:.3rem}
 .demo{font-size:.85rem;color:var(--err);text-align:center;margin:0}
 footer{text-align:center;margin-top:clamp(40px,8vw,64px);color:var(--ink-soft)}
-footer .script{font-family:var(--script);font-size:2rem;color:var(--ink);display:block}
+footer .script{font-family:var(--script);font-size:1.9rem;color:var(--ink);display:block}
 /* ---------- Story timeline ---------- */
 .story{list-style:none;margin:0 auto;padding:0;max-width:520px;position:relative;text-align:left}
 .story::before{content:"";position:absolute;left:50%;top:6px;bottom:6px;border-left:1px dashed var(--ink-soft)}
@@ -378,9 +380,13 @@ button.chip{font:inherit;font-family:var(--caps);letter-spacing:.1em;font-size:.
   border:1px solid rgba(255,255,255,.85);background:rgba(20,42,87,.38);animation:pulse 2.4s ease-in-out infinite}
 .no-video .film-open{background:transparent}
 .no-video .film-open span{color:var(--ink);background:rgba(251,252,254,.9);border-color:var(--ink)}
-.film-ui{position:absolute;top:calc(14px + env(safe-area-inset-top,0px));right:calc(14px + env(safe-area-inset-right,0px))}
+.film-ui{position:fixed;z-index:60;top:calc(12px + env(safe-area-inset-top,0px));
+  right:max(calc(12px + env(safe-area-inset-right,0px)),calc((100% - min(100vw,100svh * 9 / 16)) / 2 + 12px))}   /* top-right of the invitation column, stays while scrolling */
+.film-ui .chip{background:rgba(251,246,239,.92);box-shadow:0 2px 10px -4px rgba(106,84,66,.4)}
 .scroll-cue{position:absolute;left:50%;bottom:calc(22px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);display:grid;justify-items:center;
   text-decoration:none;font-family:var(--caps);letter-spacing:.22em;font-size:.85rem;color:var(--ink);background:rgba(251,252,254,.88);padding:.5rem 1.1rem .3rem;border-radius:999px;white-space:nowrap}
+html.film-lock,html.film-lock body{overflow:hidden;overscroll-behavior:none}
+html.film-lock body{touch-action:none}
 .scroll-cue svg{width:18px;height:18px;animation:nudge 1.6s ease-in-out infinite}
 @keyframes nudge{50%{transform:translateY(4px)}}
 
@@ -403,11 +409,11 @@ button.chip{font:inherit;font-family:var(--caps);letter-spacing:.1em;font-size:.
   gap:.2cqh;text-align:center;color:#6a5442;opacity:0;pointer-events:none}
 .banner-text.on{opacity:1;animation:write 2.4s ease-out both}
 /* script letters lean right and their tails run past the text box, so nudge left to look centred */
-.banner-text .bn{font-family:var(--script);font-size:5.7cqw;line-height:1.05;white-space:nowrap;transform:translateX(-1.6cqw)}
+.banner-text .bn{font-family:var(--script);font-size:6.2cqw;line-height:1.1;white-space:nowrap;transform:translateX(-1cqw)}
 .banner-text .bl{display:grid;justify-items:center;line-height:1.1}
 .banner-text .bd{font-family:var(--serif);font-size:3.6cqw;letter-spacing:.1em;font-weight:500}
 .banner-text .dot{display:none}
-.banner-text .bs{font-family:var(--script);font-size:5.2cqw;line-height:1.15;margin-top:.9cqh;transform:translateX(-1cqw)}
+.banner-text .bs{font-family:var(--script);font-size:5.4cqw;line-height:1.15;margin-top:.6cqh;transform:translateX(-.6cqw)}
 @keyframes write{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
 
 /* ---------- Dress code (pastels) ---------- */
@@ -463,10 +469,10 @@ main{padding-inline:0}
 html{font-size:14.5px}
 body{font-size:15.5px}
 .invite .names{font-size:clamp(2.2rem,9.4vw,2.9rem)}
-h2{font-size:clamp(2rem,7.6vw,2.5rem)}
+h2{font-size:clamp(1.9rem,7vw,2.3rem)}
 .verse{font-size:.92rem}
 .host-parents{font-size:1.12rem}
-.host-home{font-size:1.32rem}
+.host-home{font-size:1.3rem}
 .invite-line,.solemn{font-size:1rem}
 .partner-of{font-size:.98rem}
 .w-day{font-size:2.2rem}
@@ -590,7 +596,7 @@ footer{margin-top:0}
       <p class="host-parents" id="hostParents"></p>
       <p class="host-home" id="hostHome"></p>
       <p class="invite-line" id="inviteLine"></p>
-      <h1 class="names"><span id="p1"></span><span class="amp">with</span><span id="p2"></span></h1>
+      <h1 class="names"><span id="p1"></span><span class="amp">to</span><span id="p2"></span></h1>
       <p class="partner-of" id="partnerOf"></p>
       <p class="partner-home" id="partnerHome"></p>
       <p class="on">on</p>
@@ -605,8 +611,8 @@ footer{margin-top:0}
         <div class="cd"><b id="cdD">–</b><span>days</span></div>
         <div class="cd"><b id="cdH">–</b><span>hours</span></div>
         <div class="cd"><b id="cdM">–</b><span>minutes</span></div>
+        <div class="cd"><b id="cdS">–</b><span>seconds</span></div>
       </div>
-      <div class="links" style="margin-top:1.4rem"><button class="chip" id="replayFilm" type="button">Watch the film again</button></div>
     </section>
 
     <svg class="rule" viewBox="0 0 180 18" aria-hidden="true"><path d="M0 9 H70 M110 9 H180 M90 2 q8 7 0 14 q-8 -7 0 -14z M78 9 a3 3 0 1 0 0.1 0 M102 9 a3 3 0 1 0 0.1 0" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
@@ -656,12 +662,12 @@ footer{margin-top:0}
 
       <form id="form" novalidate>
         <div>
-          <label for="name">Your name or family name</label>
-          <input id="name" name="name" type="text" autocomplete="name" required maxlength="80" placeholder="e.g. The Mathew Family">
+          <label for="name">Your name or family name and place</label>
+          <input id="name" name="name" type="text" autocomplete="name" required maxlength="80" placeholder="e.g. The Mathew Family, Aluva">
         </div>
         <div>
           <label for="phone">Phone number</label>
-          <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required maxlength="20" placeholder="+91 98xxx xxxxx">
+          <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="numeric" pattern="[0-9]*" required maxlength="15" placeholder="9876543210">
           <p class="hint">We use this to keep one reply per home.</p>
         </div>
         <div>
@@ -724,7 +730,7 @@ footer{margin-top:0}
     <svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 9q2 3 0 6M18.5 6.5q4.5 5.5 0 11"/></svg>
     <svg class="off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M17 9l5 6M22 9l-5 6"/></svg>
   </button>
-  <audio id="music" loop preload="none"></audio>
+  <audio id="music" preload="none"></audio>   <!-- a 150-second clip, fading out gently from 0:25, that plays once, from the tap -->
 </main>
 
 <script>
@@ -740,9 +746,11 @@ footer{margin-top:0}
 
   // ---- the invitation wording, from the hosting family's side ----
   const host = W.families[W.host], other = W.families[W.guestOf], wh = W.when;
-  txt("verse", W.verse); txt("hostParents", host.parents); txt("hostHome", host.home);
+  // Daryl's side writes "Mr." and "Mrs." before each parent's name
+  const withTitles = p => W.parentTitles ? p.replace(/^(.+?)\s*&\s*(.+)$/, "Mr. $1 & Mrs. $2") : p;
+  txt("verse", W.verse); txt("hostParents", withTitles(host.parents)); txt("hostHome", host.home);
   txt("inviteLine", W.inviteLine + " " + W.child);
-  txt("partnerOf", W.partnerRel + " " + other.parents); txt("partnerHome", other.home);
+  txt("partnerOf", W.partnerRel + " " + withTitles(other.parents)); txt("partnerHome", other.home);
   txt("wMonth", wh.month); txt("wWeekday", wh.weekday); txt("wDay", wh.day); txt("wTime", wh.time); txt("wYear", wh.year);
   $("whenBlock").setAttribute("aria-label", `${wh.weekday}, ${wh.day} ${wh.month} ${wh.year}, ${wh.time}`);
   txt("solemn", W.solemn);
@@ -763,11 +771,12 @@ footer{margin-top:0}
     const cal = "https://calendar.google.com/calendar/render?action=TEMPLATE&text=" +
       encodeURIComponent(W.partnerOne + " & " + W.partnerTwo + " · " + e.name) +
       "&dates=" + e.start + "/" + e.end + "&location=" + encodeURIComponent(e.venue + ", " + e.address);
-    [["h3", e.name], ["p.time", e.time], ["p.venue", e.venue], ["p.addr", e.address]].forEach(([tag, v]) => {
+    [["h3", e.name], ["p.time", e.time], ["p.venue", e.venue], ["p.addr", e.address], ["p.note", e.note]].forEach(([tag, v]) => {
+      if (!v) return;
       const [t, c] = tag.split("."); const el = document.createElement(t); if (c) el.className = c; el.textContent = v; card.appendChild(el);
     });
     const links = document.createElement("div"); links.className = "links";
-    [["Directions", maps], ["Add to calendar", cal]].forEach(([l, h]) => {
+    [["Directions", maps]].forEach(([l, h]) => {
       const a = document.createElement("a"); a.className = "chip"; a.href = h; a.target = "_blank"; a.rel = "noopener"; a.textContent = l; links.appendChild(a);
     });
     // location map shown under each venue; lazy-loaded so it costs nothing until scrolled to
@@ -816,10 +825,22 @@ footer{margin-top:0}
     if (okImg(fl.bottom)) root.style.setProperty("--fl-bottom", `url("${fl.bottom}")`);
   }
 
+  // phone: digits 0-9 only, whatever is typed or pasted
+  $("phone").addEventListener("beforeinput", e => {     // keep only the digits of whatever is typed, autofilled or pasted
+    const t = e.data ?? (e.dataTransfer && e.dataTransfer.getData("text")) ?? "";
+    if (!/^(insert)/.test(e.inputType) || !/\D/.test(t)) return;
+    e.preventDefault();
+    const el = e.target, d = t.replace(/\D/g, "");
+    el.setRangeText(d, el.selectionStart, el.selectionEnd, "end");
+    el.dispatchEvent(new Event("input", { bubbles: true }));
+  });
+  $("phone").addEventListener("input", e => { const v = e.target.value.replace(/\D/g, "").slice(0, 15); if (v !== e.target.value) e.target.value = v; });
+
   // ---- music (starts only when a guest taps, as phones require) ----
   const audio = $("music"), mBtn = $("musicBtn");
   if (W.musicFile) {
     audio.src = W.musicFile; mBtn.hidden = false;
+    audio.addEventListener("ended", () => { mBtn.setAttribute("aria-pressed", "false"); mBtn.setAttribute("aria-label", "Play music"); });
     mBtn.addEventListener("click", () => {
       if (audio.paused) { audio.play().then(() => { mBtn.setAttribute("aria-pressed", "true"); mBtn.setAttribute("aria-label", "Pause music"); }).catch(() => {}); }
       else { audio.pause(); mBtn.setAttribute("aria-pressed", "false"); mBtn.setAttribute("aria-label", "Play music"); }
@@ -830,9 +851,9 @@ footer{margin-top:0}
   const target = new Date(W.dateISO).getTime();
   function tick(){
     let s = Math.max(0, Math.floor((target - Date.now())/1000));
-    txt("cdD", Math.floor(s/86400)); txt("cdH", Math.floor(s%86400/3600)); txt("cdM", Math.floor(s%3600/60));
+    txt("cdD", Math.floor(s/86400)); txt("cdH", Math.floor(s%86400/3600)); txt("cdM", Math.floor(s%3600/60)); txt("cdS", s%60);
   }
-  tick(); setInterval(tick, 30000);
+  tick(); setInterval(tick, 1000);
 
   // ---- opening film (or the printed Save the Date card) ----
   const hero = $("heroFilm"), vid = $("filmVid"), openBtn = $("filmOpen"), cue = $("scrollCue"), ui = $("filmUi");
@@ -843,6 +864,14 @@ footer{margin-top:0}
   };
   const frames = (W.frames || []).filter(Boolean), frameImgs = [];
   let frameTimers = [];
+  // keep guests on the opening scene until it has finished building
+  const root = document.documentElement;
+  const stopScroll = e => { if (root.classList.contains("film-lock")) e.preventDefault(); };
+  ["wheel", "touchmove"].forEach(t => window.addEventListener(t, stopScroll, { passive: false }));
+  window.addEventListener("keydown", e => { if (root.classList.contains("film-lock") && /^(ArrowDown|ArrowUp|PageDown|PageUp|Space| |End|Home)$/.test(e.key)) e.preventDefault(); });
+  const lockScroll = () => { if (window.scrollY < 20) root.classList.add("film-lock"); };
+  const unlockScroll = () => root.classList.remove("film-lock");
+  let unlockSafety;
   if (W.video) {
     vid.src = W.video; if (W.poster) vid.poster = W.poster;
     vid.hidden = false; $("stdCard").hidden = true;
@@ -863,7 +892,7 @@ footer{margin-top:0}
       $("frames").appendChild(im); frameImgs.push(im);
     });
   } else {
-    hero.classList.add("no-video"); $("replayFilm").hidden = true;
+    hero.classList.add("no-video");
   }
   function playFrames(){
     frameTimers.forEach(clearTimeout); frameTimers = [];
@@ -872,28 +901,30 @@ footer{margin-top:0}
     const fr = $("frames"); fr.classList.add("reset");
     bt.classList.remove("on"); frameImgs.forEach((im, i) => im.classList.toggle("on", i === 0));
     void fr.offsetWidth; fr.classList.remove("reset");
-    frameImgs.forEach((im, i) => { if (i) frameTimers.push(setTimeout(() => im.classList.add("on"), i * step)); });
-    const last = (frameImgs.length - 1) * step;
-    frameTimers.push(setTimeout(() => bt.classList.add("on"), last + 900));
-    frameTimers.push(setTimeout(() => { cue.hidden = false; ui.hidden = false; }, last + 3400));
+    const first = 250;                               // the backdrop starts almost as soon as the guest taps
+    frameImgs.forEach((im, i) => { if (i) frameTimers.push(setTimeout(() => im.classList.add("on"), first + (i - 1) * step)); });
+    const last = first + (frameImgs.length - 2) * step;
+    frameTimers.push(setTimeout(() => bt.classList.add("on"), last + 800));
+    frameTimers.push(setTimeout(() => { cue.hidden = false; ui.hidden = false; unlockScroll(); }, last + 2600));
   }
   function playFilm(){
     openBtn.hidden = true; startMusic();
+    lockScroll(); clearTimeout(unlockSafety); unlockSafety = setTimeout(unlockScroll, 20000);   // never trap anyone
     if (!W.video && frames.length) { playFrames(); return; }
     if (W.video) {
       vid.muted = !!W.musicFile;           // separate music file wins over the video's own sound
       vid.currentTime = 0;
       vid.play().catch(() => { vid.muted = true; vid.play().catch(() => {}); });
-      setTimeout(() => { cue.hidden = false; }, 5000);
+      setTimeout(() => { cue.hidden = false; unlockScroll(); }, 5000);
     } else {
-      $("stdCard").classList.add("lift"); cue.hidden = false;
+      $("stdCard").classList.add("lift"); cue.hidden = false; unlockScroll();
     }
   }
   openBtn.addEventListener("click", playFilm);
-  $("filmReplay").addEventListener("click", () => { ui.hidden = true; playFilm(); });
-  $("replayFilm").addEventListener("click", () => { window.scrollTo({ top: 0, behavior: "smooth" }); playFilm(); });
+  $("filmReplay").addEventListener("click", () => { ui.hidden = true; cue.hidden = true; window.scrollTo({ top: 0, behavior: "instant" }); playFilm(); });
+  if (params.get("skip") !== "1" && (frames.length || W.video)) lockScroll();   // until "tap to open"
   if (params.get("skip") === "1") {
-    openBtn.hidden = true; cue.hidden = false;
+    openBtn.hidden = true; cue.hidden = false; ui.hidden = false;
     frameImgs.forEach(im => im.classList.add("on")); if (frames.length) $("bannerText").classList.add("on");
     $("details").scrollIntoView();
   }
@@ -946,7 +977,7 @@ footer{margin-top:0}
     const name = $("name").value.trim(), phone = $("phone").value.trim();
     const digits = phone.replace(/\D/g, "");
     if (!name) { msg("Please add your name so we know who is replying.", true); $("name").focus(); return; }
-    if (digits.length < 8) { msg("Please enter a full phone number, including the country code if you are outside India.", true); $("phone").focus(); return; }
+    if (digits.length < 8) { msg("Please enter a full phone number using digits only, with the country code first if you are outside India (e.g. 447911123456).", true); $("phone").focus(); return; }
     const yes = attending();
     const data = {
       name, phone, attending: yes ? "yes" : "no",
