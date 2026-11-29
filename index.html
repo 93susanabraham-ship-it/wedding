@@ -30,7 +30,7 @@ const WEDDING = {
              regards: "",
              contactPhone: "94001 34630 / 94001 34631",
              SCRIPT_URL: "" },     // web-app URL of the script in Susan's Sheet
-    daryl: { parentTitles: true, partnerOne: "Daryl", partnerTwo: "Susan", monogram: "D&S",
+    daryl: { parentTitles: true, rsvp: false, partnerOne: "Daryl", partnerTwo: "Susan", monogram: "D&S",
              host: "daryl", guestOf: "susan", child: "son", partnerRel: "D/o",
              regards: "With love and regards,\nSteve, Kavya, Staryl, Philip, Dylan, Derin, Daniel",
              contactPhone: "98950 15918",
@@ -57,8 +57,8 @@ const WEDDING = {
   // OR build the diorama from still images (see VIDEO-BRIEF.md): each image is the
   // previous one plus one new element. They appear one after another, then your
   // names and date are written onto the banner. Used when "video" is empty.
-  frames: ["frames/1-arch.jpg", "frames/2-backdrop.jpg", "frames/3-stage.jpg", "frames/4-gazebo.jpg",
-           "frames/5-flowers.jpg", "frames/6-couple.jpg", "frames/7-banner.jpg"],
+  frames: ["frames/1-arch.jpg?v=2", "frames/2-backdrop.jpg?v=2", "frames/3-stage.jpg?v=2", "frames/4-gazebo.jpg?v=2",
+           "frames/5-flowers.jpg?v=2", "frames/6-couple.jpg?v=2", "frames/7-banner.jpg?v=2"],
   frameStep: 1.25,     // seconds between images (the first one starts right after the tap)
   // Frames that "bloom" outward from these points (where the new flowers are) instead of fading in.
   // Numbers are image positions in the list above; points are "x% y%" across the image.
@@ -761,6 +761,10 @@ footer{margin-top:0}
   document.title = W.partnerOne + " & " + W.partnerTwo + " · Wedding";
   if (invitee) $("name").value = invitee;
   if (!W.SCRIPT_URL) $("demoNote").hidden = false;
+  if (W.rsvp === false) {             // this side has no reply form: hide it and the divider above it
+    const r = $("rsvp"); r.hidden = true; r.style.display = "none";
+    const rule = r.previousElementSibling; if (rule && rule.matches("svg.rule")) rule.style.display = "none";
+  }
 
   // ---- events ----
   const evWrap = $("events"), evChecks = $("eventChecks");
